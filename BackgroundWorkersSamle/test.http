@@ -1,0 +1,11 @@
+POST http://localhost:5000/send-email HTTP/1.1
+Content-Type: application/json
+
+{
+  "to": "insider.smidt@gmail.com",
+  "subject": "Test Email",
+  "htmlBody": "<h1>Hello, World!</h1>",
+  "textBody": "Hello, World!",
+  "from": "sender@example.com",
+  "fromName": "Sender Name"
+}
